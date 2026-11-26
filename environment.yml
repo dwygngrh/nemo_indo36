@@ -1,0 +1,24 @@
+# Author: Dr Dwiyoga Nugroho, Research Center Oceanography BRIN
+# Version: 26-Nov-2026
+# Made in CERFACS-Toulouse, France
+name: nemo_prepro
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - pandas
+  - xarray
+  - netcdf4
+  - numba
+  - cdsapi
+  - copernicusmarine
+  - pip
+  - shapely>=2
+  - fiona
+  - pyproj
+  - tk
+  - matplotlib
+  - pyshp
+  - metpy

@@ -1,0 +1,35 @@
+# Author: Dr Dwiyoga Nugroho, Research Center Oceanography BRIN
+# Version: 26-Nov-2026
+# Made in CERFACS-Toulouse, France
+# Configuration for make_bathymetry_mask_gui_fixed.py (INI syntax)
+# Paths are relative to this namelist, unless absolute.
+[bathy]
+gebco = Data/GEBCO/gebco_2026.nc
+grid = run/coordinates.nc
+output = run/bathy_meter.nc
+temp_mask = run/temporary_mask.nc
+skip_gui = false
+# Automatically display SEA.shp coastline overlay when the GUI opens.
+show_coastline_gui = true
+# In the GUI, click Save Mask to persist edits to temp_mask before closing.
+# If temporary_mask.nc exists, use it without regenerating from SEA.shp.
+# Existing mask is never overwritten automatically.
+reuse_existing_mask = true
+elevation_var = elevation
+land_shp = Data/Coastline/SEA.shp
+polygon_chunk = 100000
+fill_tile = 256
+fill_halo = 64
+
+# bilinear | natural | nearest
+interpolation = bilinear
+min_depth = 0.555984
+max_depth = 7383.04
+sigma = 0.0
+margin = 1.0
+
+# SEA.shp creates the INITIAL mask. GUI edits define the FINAL land/ocean mask.
+
+# Natural-neighbour settings (used only if interpolation = natural)
+nn_tile = 64
+nn_halo = 3
